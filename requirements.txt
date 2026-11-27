@@ -1,0 +1,15 @@
+# Direct dependencies of the notebooks and the Streamlit app.
+# Versions are not pinned here. To pin the versions you actually used, run
+# "pip freeze" inside your activated environment and keep the lines for these packages.
+pandas
+numpy
+scikit-learn
+lightgbm
+imbalanced-learn
+shap
+joblib
+streamlit
+ollama
+ucimlrepo
+jupyter
+ipykernel

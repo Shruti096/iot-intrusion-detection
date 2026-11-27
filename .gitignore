@@ -1,0 +1,30 @@
+# Python environments
+venv/
+.venv/
+iot-ids-env/
+env/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Captures and flow data (large; the dataset is downloaded by ucimlrepo)
+*.pcap
+*.pcapng
+*.csv
+data/
+
+# Trained models: keep only the four files the app needs
+*.pkl
+!saved/stage1_reduced47_model.pkl
+!saved/stage2_v2_model.pkl
+!saved/label_encoder.pkl
+saved/*.json
+!saved/feature_ranges_v2.json
+
+# Editor, OS and misc
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log
+.env
